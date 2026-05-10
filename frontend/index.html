@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>DeepGuard IDS | AI Network Threat Intelligence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <div class="logo">
+                <span class="icon">🛡️</span>
+                <h1>DeepGuard<span class="highlight">IDS</span></h1>
+            </div>
+            <p class="subtitle">CNN-LSTM Powered Network Intrusion Detection</p>
+        </header>
+
+        <div class="dashboard">
+            <section class="upload-section glass-panel">
+                <h2>Analyze Traffic</h2>
+                <div class="drop-zone" id="drop-zone">
+                    <div class="drop-zone-content">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="upload-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                        <p>Drag & Drop your PCAP/CSV/TXT/LOG file here</p>
+                        <span class="or-divider">OR</span>
+                        <label for="file-upload" class="btn-primary">Browse Files</label>
+                        <input type="file" id="file-upload" accept=".csv,.txt,.log,text/plain" hidden>
+                    </div>
+                </div>
+                <div id="file-info" class="file-info hidden">
+                    <span id="file-name"></span>
+                    <button id="remove-file" class="btn-icon">×</button>
+                </div>
+                <button id="analyze-btn" class="btn-analyze" disabled>Start Deep Analysis</button>
+                
+                <div id="loading-state" class="loading-state hidden">
+                    <div class="spinner"></div>
+                    <p>Neural Network Interrogating Traffic...</p>
+                </div>
+            </section>
+
+            <section class="results-section glass-panel">
+                <h2>Intelligence Report</h2>
+                <div id="initial-state" class="initial-state">
+                    <p>Upload data to generate threat intelligence report.</p>
+                </div>
+                
+                <div id="results-content" class="results-content hidden">
+                    <div class="summary-cards">
+                        <div class="card status-card safe" id="overall-status">
+                            <h3>Status</h3>
+                            <div class="status-indicator"></div>
+                            <span id="status-text">Analyzing</span>
+                        </div>
+                        <div class="card stat-card">
+                            <h3>Total Flows</h3>
+                            <span id="total-analyzed" class="counter">0</span>
+                        </div>
+                        <div class="card stat-card">
+                            <h3>Benign Flows</h3>
+                            <span id="benign-flows" class="counter">0</span>
+                        </div>
+                        <div class="card stat-card danger">
+                            <h3>Threats Detected</h3>
+                            <span id="threats-detected" class="counter">0</span>
+                        </div>
+                    </div>
+
+                    <div class="insight-grid">
+                        <div class="chart-panel card">
+                            <h3>Traffic Distribution</h3>
+                            <canvas id="resultsChart"></canvas>
+                        </div>
+                        <div class="breakdown-panel">
+                            <div class="card breakdown-card">
+                                <h3>Threat Breakdown</h3>
+                                <ul class="attack-list" id="attack-list">
+                                    <li>Upload data to view attack categories and counts.</li>
+                                </ul>
+                            </div>
+                            <div class="card tactical-card">
+                                <h3>Operational Summary</h3>
+                                <p id="insight-text">The report will surface the highest-risk attack types and provide actionable intelligence for response planning.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js?v=2"></script>
+</body>
+</html>

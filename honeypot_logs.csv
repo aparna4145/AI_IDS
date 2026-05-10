@@ -1,0 +1,13 @@
+{"timestamp":"2026-01-05 10:12:21","src_ip":"192.168.1.10","username":"root","password":"admin","session_duration":2.3}
+{"timestamp":"2026-01-05 10:12:25","src_ip":"192.168.1.10","username":"root","password":"123456","session_duration":1.9}
+{"timestamp":"2026-01-05 10:12:29","src_ip":"192.168.1.10","username":"root","password":"toor","session_duration":2.1}
+{"timestamp":"2026-01-05 10:14:02","src_ip":"203.0.113.45","username":"admin","password":"password","session_duration":3.5}
+{"timestamp":"2026-01-05 10:14:07","src_ip":"203.0.113.45","username":"admin","password":"admin123","session_duration":3.1}
+{"timestamp":"2026-01-05 10:20:44","src_ip":"45.33.32.156","username":"test","password":"test","session_duration":0.8}
+{"timestamp":"2026-01-05 10:20:45","src_ip":"45.33.32.156","username":"test","password":"test1","session_duration":0.7}
+{"timestamp":"2026-01-05 10:20:46","src_ip":"45.33.32.156","username":"test","password":"test2","session_duration":0.9}
+{"timestamp":"2026-01-05 10:20:47","src_ip":"45.33.32.156","username":"test","password":"test3","session_duration":0.6}
+{"timestamp":"2026-01-05 11:01:10","src_ip":"10.0.0.5","username":"user","password":"welcome","session_duration":12.4}
+{"timestamp":"2026-01-05 11:45:32","src_ip":"198.51.100.22","username":"oracle","password":"oracle","session_duration":1.2}
+{"timestamp":"2026-01-05 11:45:33","src_ip":"198.51.100.22","username":"oracle","password":"oracle123","session_duration":1.1}
+{"timestamp":"2026-01-05 11:45:34","src_ip":"198.51.100.22","username":"oracle","password":"manager","session_duration":1.0}

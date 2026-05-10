@@ -1,0 +1,12 @@
+2026-05-09 10:15:23 INFO User login successful: admin from 192.168.1.100
+2026-05-09 10:15:45 WARNING Failed login attempt: invalid password for user admin from 192.168.1.200
+2026-05-09 10:16:01 ERROR Authentication failed: user root from 10.0.0.5
+2026-05-09 10:16:12 INFO System startup completed
+2026-05-09 10:16:28 WARNING Suspicious activity detected: multiple failed logins from 192.168.1.200
+2026-05-09 10:17:03 ERROR Access denied: unauthorized access attempt from 203.0.113.45
+2026-05-09 10:17:15 INFO Database connection established
+2026-05-09 10:17:32 WARNING Malware signature detected in file upload from 45.33.32.156
+2026-05-09 10:18:01 ERROR SQL injection attempt blocked from 198.51.100.22
+2026-05-09 10:18:15 INFO Backup completed successfully
+2026-05-09 10:18:28 WARNING Exploit attempt detected: buffer overflow from 10.0.0.5
+2026-05-09 10:19:02 INFO User logout: admin from 192.168.1.100
